@@ -1,0 +1,21 @@
+Test_Case,Symptoms,Expected_Prediction,Test_Type
+TC1,"dizziness,headache,lack_of_concentration,loss_of_balance",Hypertension ,system
+TC2,"yellow_urine,constipation,coma,pain_during_bowel_movements",Dimorphic hemmorhoids(piles),system
+TC3,"itching,skin_rash,ulcers_on_tongue,cramps",Fungal infection,blackbox
+TC4,"loss_of_appetite,yellowish_skin,pain_behind_the_eyes",Chronic cholestasis,system
+TC5,"dark_urine,abdominal_pain",Hepatitis E,blackbox
+TC6,"cough,stomach_pain,acidity,ulcers_on_tongue",GERD,blackbox
+TC7,"blurred_and_distorted_vision,muscle_wasting,knee_pain,hip_joint_pain",Osteoarthristis,system
+TC8,"extra_marital_contacts,high_fever",AIDS,blackbox
+TC9,"breathlessness,high_fever,fatigue,family_history,mucoid_sputum",Bronchial Asthma,system
+TC10,skin_rash,Acne,unit
+TC11,"burning_micturition,muscle_wasting",Urinary tract infection,validation
+TC12,red_sore_around_nose,Fungal infection,unit
+TC13,"diarrhoea,nausea,vomiting,muscle_pain,high_fever",Malaria,blackbox
+TC14,"silver_like_dusting,skin_peeling,skin_rash,joint_pain,inflammatory_nails",Psoriasis,validation
+TC15,"stomach_pain,cough",GERD,validation
+TC16,"abdominal_pain,yellowish_skin,yellowing_of_eyes",Chronic cholestasis,unit
+TC17,"fatigue,fast_heart_rate",Hyperthyroidism,unit
+TC18,"weight_loss,abdominal_pain,vomiting,high_fever",Jaundice,system
+TC19,"blurred_and_distorted_vision,muscle_wasting",Osteoarthristis,unit
+TC20,"watering_from_eyes,high_fever,muscle_wasting,patches_in_throat,stiff_neck",AIDS,blackbox
