@@ -1,2 +1,6 @@
+# Backend / Python
 __pycache__/
-.ipynb_checkpoints4
+# jupyter Notebook
+.ipynb_checkpoints
+# IDE / OS
+.vscode/
